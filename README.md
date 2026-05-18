@@ -8,9 +8,10 @@ Currently, I'm focused on learning, experimenting, and turning ideas into realit
 - Exploring mobile development with Flutter.
 - Building projects step by step (stay tuned for something exciting!).
 - Dreaming big, working steadily—startup ambitions in progress.
+- Learning godot engine to make a little 2D mobile game.
 
 ## 🎮 Hobbies & Interests
-- MMORPG games (love the teamwork and strategy!)
+- MMORPG game
 - Reading books (always hungry for new perspectives)
 - Deeply interested in **geopolitical conflicts** and world affairs.
 
